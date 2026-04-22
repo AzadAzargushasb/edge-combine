@@ -68,7 +68,7 @@ def combine_edge_folder(folder: Path,
     np.savetxt(out_path,
                combined,
                fmt=f"%.{precision}f",
-               delimiter=" ")
+               delimiter="\t")
     
     print(f"\n✔ Combined order ({sort_description}):")
     for p, b in zip(edge_files, blocks):

@@ -1,6 +1,6 @@
 # Edge Combiner
 
-Combine multiple `.edge` adjacency‑matrix files (square, whitespace‑delimited) into a single block‑diagonal super‑matrix—largest component first—using a simple cross‑platform CLI.
+Combine multiple `.edge` adjacency‑matrix files (square, whitespace‑delimited inputs; tab‑delimited output) into a single block‑diagonal super‑matrix—largest component first—using a simple cross‑platform CLI.
 
 ---
 
